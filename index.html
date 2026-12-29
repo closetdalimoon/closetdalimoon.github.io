@@ -4,75 +4,82 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <title>Livia | Looks, dicas e decoração</title>
-    <meta name="description" content="Looks, dicas e decoração da Shein e da Shopee. Vitrines com o link de cada peça e cupom da Shein para novos usuários." />
-    <meta property="og:title" content="Livia | Looks, dicas e decoração" />
-    <meta property="og:description" content="Vitrines da Shein e da Shopee e cupom da Shein para novos usuários." />
+    <title>Closet da Lívia | Looks, decoração e achadinhos</title>
+    <meta name="description" content="Looks, decoração e achadinhos da Shein e da Shopee. Minhas escolhas com o link de cada peça e cupom da Shein para novos usuários." />
+    <meta property="og:title" content="Closet da Lívia" />
+    <meta property="og:description" content="Looks, decoração e achadinhos. Minhas escolhas da Shein e da Shopee." />
+    <meta property="og:image" content="https://ateliercriar-curadoria.github.io/img/closet-da-livia.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <style>
+      @font-face { font-family: "Garden House Signature"; src: url("fonts/GardenHouseSignature.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
       * { box-sizing: border-box; }
       :root {
-        --wine: #5c0a14; --cherry: #8a1226; --rose: #d8506e; --rose-soft: #f2c4cf;
-        --blush: #fbe9ec; --cream: #f6e7d8; --ink: #3a1a1f; --ink-soft: #7a5a5f;
+        --wine: #5f311e; --cherry: #c9808f; --rose: #cf8594; --rose-soft: #f3c5c1;
+        --pink: #f3c5c1; --pink-deep: #ebb9b6; --blush: #fcf0ec; --cream: #faf2e6; --ink: #4a2a20; --ink-soft: #85685f;
       }
       body {
         margin: 0; font-family: "Poppins", system-ui, sans-serif; color: var(--ink);
-        background: linear-gradient(180deg, #fbe3e8 0%, #fdf1ec 45%, #fff8f3 100%); background-attachment: fixed;
-        min-height: 100vh; padding: 34px 18px calc(40px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        background:
+          radial-gradient(circle at 1px 1px, rgba(207, 133, 148, .14) 1.5px, transparent 1.6px) 0 0 / 26px 26px,
+          linear-gradient(180deg, #f8dbd5 0%, #fbeae4 40%, #faf2e6 100%);
+        background-attachment: scroll;
+        min-height: 100vh; padding: 36px 18px calc(40px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
       }
       .wrap { max-width: 480px; margin: 0 auto; }
+      .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
       .top { text-align: center; }
-      .hi { margin: 0; font-size: .8rem; letter-spacing: .22em; text-transform: uppercase; color: var(--cherry); font-weight: 500; }
-      h1 { margin: 8px 0 0; font-weight: 700; font-size: clamp(2.4rem, 11vw, 3.1rem); line-height: 1.05; color: var(--wine); letter-spacing: -.02em; }
-      h1 .sp { color: var(--rose); font-size: .55em; vertical-align: .35em; }
-      .sub { margin: 10px auto 0; max-width: 30ch; font-size: 1rem; line-height: 1.5; color: var(--ink-soft); }
-      .social { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
-      .social a { display: inline-flex; align-items: center; min-height: 42px; padding: 0 20px; border-radius: 999px; background: #fff; color: var(--wine); text-decoration: none; font-size: .9rem; font-weight: 500; border: 1.5px solid var(--rose-soft); }
-
-      .links { display: grid; gap: 12px; margin-top: 28px; }
-      .btn {
-        display: flex; align-items: center; gap: 14px; min-height: 68px; padding: 10px 14px 10px 20px;
-        border-radius: 999px; text-decoration: none; background: var(--cherry); color: #fff;
-        box-shadow: 0 12px 24px rgba(138, 18, 38, .22);
+      .avatar {
+        display: block; width: min(80vw, 310px); height: auto; aspect-ratio: 1; margin: 0 auto;
+        filter: drop-shadow(0 10px 16px rgba(207, 133, 148, .35));
       }
-      .btn.alt { background: #fff; color: var(--wine); border: 1.5px solid var(--rose-soft); box-shadow: 0 10px 22px rgba(138, 18, 38, .08); }
+      h1 { margin: 4px 0 0; display: flex; align-items: center; justify-content: center; gap: 4px; font-family: "Garden House Signature", "Poppins", cursive; font-weight: 400; font-size: clamp(3rem, 14.5vw, 4.2rem); line-height: 1.15; color: var(--wine); letter-spacing: 0; text-shadow: 0 5px 16px rgba(207, 133, 148, .35); }
+      h1 svg { flex: none; width: .34em; height: .34em; fill: none; stroke: #cf8594; stroke-width: 2.4; stroke-linejoin: round; filter: drop-shadow(0 3px 5px rgba(207,133,148,.35)); }
+      .social { display: flex; justify-content: center; gap: 10px; margin-top: 18px; }
+      .social a { display: inline-flex; align-items: center; min-height: 42px; padding: 0 22px; border-radius: 999px; background: #fff; color: var(--wine); text-decoration: none; font-size: .9rem; font-weight: 500; border: 1.5px solid var(--rose-soft); }
+
+      .picks { margin-top: 30px; text-align: center; }
+      .picks h2 { margin: 0; font-weight: 700; font-size: 1.5rem; color: var(--wine); letter-spacing: -.01em; }
+      .picks h2::before, .picks h2::after { content: "♡"; color: #cf8594; font-size: .9rem; font-weight: 400; margin: 0 10px; vertical-align: .15em; }
+      .picks-sub { margin: 4px 0 0; font-size: .95rem; color: var(--ink-soft); }
+      .links { display: grid; gap: 12px; margin-top: 16px; }
+      .btn {
+        display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 10px 14px 10px 26px;
+        border-radius: 999px; text-decoration: none; background: linear-gradient(135deg, #f3c5c1, #ebb9b6); color: var(--wine);
+        box-shadow: 0 12px 24px rgba(207, 133, 148, .30);
+      }
+      .btn.alt { background: #fff; color: var(--wine); border: 1.5px solid var(--rose-soft); box-shadow: 0 10px 22px rgba(207, 133, 148, .16); }
       .btn:active { transform: scale(.985); }
       .btn .t { flex: 1; min-width: 0; }
-      .btn .t b { display: block; font-weight: 600; font-size: 1.05rem; line-height: 1.25; }
-      .btn .t span { display: block; margin-top: 1px; font-size: .82rem; opacity: .85; }
-      .btn .go { flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.2); display: grid; place-items: center; font-size: 1.15rem; }
-      .btn.alt .go { background: var(--cherry); color: #fff; }
+      .btn .t b { display: block; font-weight: 600; font-size: 1.15rem; line-height: 1.25; letter-spacing: .04em; }
+      .btn .go { flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.55); color: var(--wine); display: grid; place-items: center; font-size: 1.15rem; }
+      .btn.alt .go { background: var(--pink); color: var(--wine); }
 
       .coupon {
-        margin-top: 22px; background: var(--wine); color: var(--cream); border-radius: 28px; padding: 26px 22px 22px;
-        text-align: center; box-shadow: 0 18px 36px rgba(92, 10, 20, .25); position: relative; overflow: hidden;
+        margin-top: 26px; background: #fff; color: var(--wine); border-radius: 28px; padding: 26px 22px 22px;
+        text-align: center; border: 2px dashed var(--rose-soft); box-shadow: 0 14px 30px rgba(207, 133, 148, .16);
       }
-      .coupon::before, .coupon::after { content: ""; position: absolute; border-radius: 50%; background: rgba(216, 80, 110, .18); }
-      .coupon::before { width: 190px; height: 190px; right: -70px; top: -80px; }
-      .coupon::after { width: 130px; height: 130px; left: -50px; bottom: -60px; }
-      .coupon > * { position: relative; z-index: 1; }
-      .eyebrow { margin: 0; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rose-soft); font-weight: 500; }
-      .big { margin: 6px 0 0; font-size: 3.6rem; font-weight: 700; line-height: 1; letter-spacing: -.03em; }
+      .eyebrow { margin: 0; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: #b8697a; font-weight: 600; }
+      .big { margin: 6px 0 0; font-size: 3.6rem; font-weight: 700; line-height: 1; letter-spacing: -.03em; color: var(--wine); }
       .big small { font-size: 1.5rem; font-weight: 600; margin-left: 6px; }
-      .for { margin: 8px 0 0; font-size: .98rem; opacity: .92; }
-      .code-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 20px auto 0; max-width: 340px; padding: 8px 8px 8px 20px; background: var(--cream); color: var(--wine); border-radius: 999px; }
+      .for { margin: 8px 0 0; font-size: .98rem; color: var(--ink-soft); }
+      .code-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 20px auto 0; max-width: 340px; padding: 8px 8px 8px 20px; background: var(--blush); color: var(--wine); border-radius: 999px; border: 1.5px solid var(--rose-soft); }
       .code { font-weight: 700; font-size: 1.45rem; letter-spacing: .12em; }
-      .code-row button { min-height: 46px; padding: 0 20px; border: 0; border-radius: 999px; cursor: pointer; background: var(--cherry); color: #fff; font-family: inherit; font-weight: 600; font-size: .92rem; }
+      .code-row button { min-height: 46px; padding: 0 20px; border: 0; border-radius: 999px; cursor: pointer; background: var(--pink-deep); color: var(--wine); font-family: inherit; font-weight: 600; font-size: .92rem; }
       .code-row button:active { transform: scale(.97); }
       .steps { list-style: none; margin: 22px 0 0; padding: 0; text-align: left; display: grid; gap: 12px; }
-      .steps li { display: flex; gap: 12px; align-items: flex-start; font-size: .94rem; line-height: 1.45; }
-      .steps .n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--rose); color: #fff; display: grid; place-items: center; font-weight: 600; font-size: .82rem; margin-top: 1px; }
-      .steps b { color: #fff; font-weight: 600; }
-      .go-cupom { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 22px; border-radius: 999px; background: var(--rose); color: #fff; text-decoration: none; font-weight: 600; }
-      .fine { margin: 12px 0 0; font-size: .76rem; color: var(--rose-soft); opacity: .9; }
+      .steps li { display: flex; gap: 12px; align-items: flex-start; font-size: .94rem; line-height: 1.45; color: var(--ink); }
+      .steps .n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--pink); color: var(--wine); display: grid; place-items: center; font-weight: 600; font-size: .82rem; margin-top: 1px; }
+      .steps b { color: var(--wine); font-weight: 600; }
+      .go-cupom { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 22px; border-radius: 999px; background: linear-gradient(135deg, #f3c5c1, #ebb9b6); color: var(--wine); text-decoration: none; font-weight: 600; box-shadow: 0 10px 20px rgba(207, 133, 148, .25); }
+      .fine { margin: 12px 0 0; font-size: .76rem; color: var(--ink-soft); }
 
       footer { margin-top: 34px; text-align: center; }
       footer p { margin: 0 auto; max-width: 42ch; font-size: .78rem; line-height: 1.6; color: var(--ink-soft); }
 
-      .toast { position: fixed; left: 50%; bottom: calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); transform: translate(-50%, 16px); opacity: 0; pointer-events: none; background: var(--wine); color: var(--cream); font-size: .92rem; font-weight: 500; padding: 13px 22px; border-radius: 999px; max-width: calc(100vw - 32px); text-align: center; transition: opacity .25s ease, transform .25s ease; box-shadow: 0 12px 26px rgba(92, 10, 20, .3); z-index: 10; }
+      .toast { position: fixed; left: 50%; bottom: calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); transform: translate(-50%, 16px); opacity: 0; pointer-events: none; background: var(--wine); color: var(--cream); font-size: .92rem; font-weight: 500; padding: 13px 22px; border-radius: 999px; max-width: calc(100vw - 32px); text-align: center; transition: opacity .25s ease, transform .25s ease; box-shadow: 0 12px 26px rgba(95, 49, 30, .28); z-index: 10; }
       .toast.show { opacity: 1; transform: translate(-50%, 0); }
       @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
     </style>
@@ -81,22 +88,26 @@
     <main class="wrap">
 
       <header class="top">
-        <p class="hi">looks · dicas · decoração · cupom</p>
-        <h1>Livia <span class="sp">✦</span></h1>
-        <p class="sub">Looks, dicas e decoração da Shein e da Shopee.</p>
+        <img class="avatar" src="img/closet-da-livia.webp" width="720" height="720" alt="Símbolo do Closet da Lívia" />
+        <h1><svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 20.5C5 15 2 11.5 2 7.6 2 4.8 4.2 2.7 6.9 2.7c1.9 0 3.8 1.1 5.1 3 1.3-1.9 3.2-3 5.1-3C19.8 2.7 22 4.8 22 7.6c0 3.9-3 7.4-10 12.9z"/></svg><span>Closet da Lívia</span><svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 20.5C5 15 2 11.5 2 7.6 2 4.8 4.2 2.7 6.9 2.7c1.9 0 3.8 1.1 5.1 3 1.3-1.9 3.2-3 5.1-3C19.8 2.7 22 4.8 22 7.6c0 3.9-3 7.4-10 12.9z"/></svg></h1>
         <div class="social">
           <a href="https://instagram.com/closetdalimoon" target="_blank" rel="noopener">Instagram</a>
           <a href="https://www.tiktok.com/@closetdalimoon" target="_blank" rel="noopener">TikTok</a>
         </div>
       </header>
 
+      <section class="picks" aria-label="Minhas escolhas">
+        <h2>Minhas escolhas</h2>
+        <p class="picks-sub">looks, decoração e achadinhos</p>
+      </section>
+
       <nav class="links" aria-label="Vitrines">
         <a class="btn" href="https://onelink.shein.com/65/6cpdwqz9d1xw" target="_blank" rel="noopener sponsored">
-          <span class="t"><b>Minhas escolhas SHEIN</b><span>looks, decoração e achadinhos</span></span>
+          <span class="t"><b>SHEIN</b></span>
           <span class="go" aria-hidden="true">→</span>
         </a>
         <a class="btn alt" href="https://collshp.com/vitrinedacaah?view=storefront" target="_blank" rel="noopener sponsored">
-          <span class="t"><b>Minhas escolhas Shopee</b><span>looks, decoração e achadinhos</span></span>
+          <span class="t"><b>Shopee</b></span>
           <span class="go" aria-hidden="true">→</span>
         </a>
       </nav>
@@ -119,7 +130,7 @@
       </section>
 
       <footer>
-        <p>@closetdalimoon · looks, dicas e decoração<br />
+        <p>@closetdalimoon · looks, decoração e achadinhos<br />
         Alguns links são de afiliada: você não paga nada a mais e ainda ajuda a manter o perfil. Preços e estoque podem mudar na loja.</p>
       </footer>
 
