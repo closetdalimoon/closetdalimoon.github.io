@@ -1,2 +1,2 @@
-# ateliercriar-curadoria.github.io
-Site de links do Atelier Criar (@criar.curadoria)
+# closetdalimoon.github.io
+Site de links do Closet da Lívia (@closetdalimoon)
