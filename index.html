@@ -4,415 +4,139 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
-    <title>Atelier Criar — Casa &amp; Design</title>
-    <meta name="description" content="Curadoria com olhar de design: casa, moda e beleza. Canal de ofertas e o link de todas as peças postadas, numeradas." />
-    <meta property="og:title" content="Atelier Criar — Casa &amp; Design" />
-    <meta property="og:description" content="Todas as peças que eu postei, numeradas, com o link para comprar." />
-    <meta property="og:image" content="img/capa.webp" />
-    <link rel="icon" href="img/avatar.webp" />
+    <title>Livia | Looks e achadinhos Shein e Shopee</title>
+    <meta name="description" content="Os melhores looks e achadinhos da Shein e da Shopee. Vitrines com o link de cada peça e cupom da Shein para novos usuários." />
+    <meta property="og:title" content="Livia | Looks e achadinhos Shein e Shopee" />
+    <meta property="og:description" content="Vitrines da Shein e da Shopee e cupom da Shein para novos usuários." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nanum+Pen+Script&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <style>
       * { box-sizing: border-box; }
       :root {
-        --olive-wall: #465233;
-        --olive: #55663a;
-        --olive-deep: #39462a;
-        --rose: #c4756c;
-        --rose-deep: #a95a52;
-        --rose-soft: #e5b3a9;
-        --nude: #f7efe1;
-        --paper: #fffaf0;
-        --ink: #3b352a;
-        --ink-soft: #6f6353;
+        --wine: #5c0a14; --cherry: #8a1226; --rose: #d8506e; --rose-soft: #f2c4cf;
+        --blush: #fbe9ec; --cream: #f6e7d8; --ink: #3a1a1f; --ink-soft: #7a5a5f;
       }
-      html { scroll-behavior: smooth; }
       body {
-        margin: 0;
-        font-family: "Jost", system-ui, sans-serif;
-        color: var(--nude);
-        /* parede listrada verde-oliva da capa do Atelier */
-        background-color: var(--olive-wall);
-        background-image: repeating-linear-gradient(90deg,
-          rgba(247, 239, 225, .055) 0 44px,
-          transparent 44px 88px);
-        padding: 22px 16px calc(34px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        margin: 0; font-family: "Poppins", system-ui, sans-serif; color: var(--ink);
+        background: linear-gradient(180deg, #fbe3e8 0%, #fdf1ec 45%, #fff8f3 100%); background-attachment: fixed;
+        min-height: 100vh; padding: 34px 18px calc(40px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
       }
-      .wrap { max-width: 600px; margin: 0 auto; }
+      .wrap { max-width: 480px; margin: 0 auto; }
 
-      /* capa panorâmica do ambiente, inteira */
-      .hero { position: relative; margin: 0; }
-      .hero .frame {
-        border-radius: 26px;
-        overflow: hidden;
-        box-shadow: 0 18px 38px rgba(24, 30, 16, .38);
-      }
-      .hero img {
-        display: block; width: 100%;
-        aspect-ratio: 2320 / 1088;
-        object-fit: cover;
-      }
-      .hero .label {
-        position: absolute; left: 18px; bottom: -13px;
-        transform: rotate(-3deg);
-        background: #fffdf7; color: var(--ink);
-        font-family: "Nanum Pen Script", cursive; font-size: 1.65rem; font-weight: 400;
-        line-height: 1; padding: 7px 16px 9px;
-        border-radius: 3px;
-        box-shadow: 0 5px 14px rgba(24, 30, 16, .28);
-      }
-      .hero .label .star { color: var(--rose); }
+      .top { text-align: center; }
+      .hi { margin: 0; font-size: .8rem; letter-spacing: .22em; text-transform: uppercase; color: var(--cherry); font-weight: 500; }
+      h1 { margin: 8px 0 0; font-weight: 700; font-size: clamp(2.4rem, 11vw, 3.1rem); line-height: 1.05; color: var(--wine); letter-spacing: -.02em; }
+      h1 .sp { color: var(--rose); font-size: .55em; vertical-align: .35em; }
+      .sub { margin: 10px auto 0; max-width: 30ch; font-size: 1rem; line-height: 1.5; color: var(--ink-soft); }
+      .social { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+      .social a { display: inline-flex; align-items: center; min-height: 42px; padding: 0 20px; border-radius: 999px; background: #fff; color: var(--wine); text-decoration: none; font-size: .9rem; font-weight: 500; border: 1.5px solid var(--rose-soft); }
 
-      /* cartão de apresentação, alinhado à esquerda */
-      .intro {
-        margin: 34px 0 0;
-        background: var(--paper); color: var(--ink);
-        border-radius: 26px;
-        padding: 24px 24px 22px;
-        box-shadow: 0 16px 34px rgba(24, 30, 16, .30);
+      .links { display: grid; gap: 12px; margin-top: 28px; }
+      .btn {
+        display: flex; align-items: center; gap: 14px; min-height: 68px; padding: 10px 14px 10px 20px;
+        border-radius: 999px; text-decoration: none; background: var(--cherry); color: #fff;
+        box-shadow: 0 12px 24px rgba(138, 18, 38, .22);
       }
-      .intro-top { display: flex; gap: 18px; align-items: center; }
-      .avatar {
-        flex: none; width: 92px; height: 92px;
-        border-radius: 50%; object-fit: cover;
-        border: 3px solid #fff;
-        box-shadow: 0 0 0 2px var(--rose-soft), 0 8px 18px rgba(59, 53, 42, .22);
-      }
-      .hand {
-        margin: 0; font-family: "Nanum Pen Script", cursive;
-        font-size: 1.9rem; font-weight: 400; line-height: 1; color: var(--rose-deep);
-      }
-      h1 {
-        margin: 3px 0 0;
-        font-family: "Fredoka", system-ui, sans-serif; font-weight: 600;
-        font-size: clamp(1.55rem, 6.4vw, 2.05rem); line-height: 1.18;
-        color: var(--olive-deep);
-      }
-      h1 .star { color: var(--rose); font-size: .72em; vertical-align: .18em; }
-      .bio { margin: 14px 0 0; font-size: 1rem; line-height: 1.6; color: var(--ink-soft); max-width: 48ch; }
-      .bio strong { color: var(--ink); font-weight: 600; }
-      @media (max-width: 430px) {
-        .intro { padding: 20px 18px 18px; }
-        .intro-top { gap: 14px; }
-        .avatar { width: 74px; height: 74px; }
-      }
+      .btn.alt { background: #fff; color: var(--wine); border: 1.5px solid var(--rose-soft); box-shadow: 0 10px 22px rgba(138, 18, 38, .08); }
+      .btn:active { transform: scale(.985); }
+      .btn .t { flex: 1; min-width: 0; }
+      .btn .t b { display: block; font-weight: 600; font-size: 1.05rem; line-height: 1.25; }
+      .btn .t span { display: block; margin-top: 1px; font-size: .82rem; opacity: .85; }
+      .btn .go { flex: none; width: 42px; height: 42px; border-radius: 50%; background: rgba(255,255,255,.2); display: grid; place-items: center; font-size: 1.15rem; }
+      .btn.alt .go { background: var(--cherry); color: #fff; }
 
-      /* canal de ofertas: pílula verde-oliva sólida */
-      .channel {
-        display: flex; align-items: center; gap: 14px;
-        margin-top: 20px; padding: 13px 14px 13px 18px;
-        background: var(--olive); color: var(--nude);
-        border-radius: 999px; text-decoration: none;
-        box-shadow: 0 10px 22px rgba(57, 70, 42, .35);
-        transition: transform .15s ease, background .15s ease;
-        min-height: 64px;
+      .coupon {
+        margin-top: 22px; background: var(--wine); color: var(--cream); border-radius: 28px; padding: 26px 22px 22px;
+        text-align: center; box-shadow: 0 18px 36px rgba(92, 10, 20, .25); position: relative; overflow: hidden;
       }
-      .channel:active { transform: scale(.985); }
-      @media (hover: hover) { .channel:hover { background: var(--olive-deep); } }
-      .wa {
-        flex: none; width: 42px; height: 42px; border-radius: 50%;
-        background: var(--nude); display: grid; place-items: center;
-      }
-      .wa svg { width: 23px; height: 23px; fill: var(--olive-deep); }
-      .channel .txt { flex: 1; min-width: 0; }
-      .channel .name { display: block; font-weight: 600; font-size: 1.06rem; line-height: 1.25; }
-      .channel .sub { display: block; margin-top: 1px; font-size: .9rem; color: #dfe4cd; }
-      .channel .go {
-        flex: none; width: 40px; height: 40px; border-radius: 50%;
-        background: var(--rose); color: #fffaf0;
-        display: grid; place-items: center; font-size: 1.15rem;
-      }
-      .howto {
-        margin: 13px 6px 0; font-size: .88rem; line-height: 1.55; color: var(--ink-soft);
-      }
-      .howto strong { color: var(--ink); font-weight: 600; }
+      .coupon::before, .coupon::after { content: ""; position: absolute; border-radius: 50%; background: rgba(216, 80, 110, .18); }
+      .coupon::before { width: 190px; height: 190px; right: -70px; top: -80px; }
+      .coupon::after { width: 130px; height: 130px; left: -50px; bottom: -60px; }
+      .coupon > * { position: relative; z-index: 1; }
+      .eyebrow { margin: 0; font-size: .78rem; letter-spacing: .2em; text-transform: uppercase; color: var(--rose-soft); font-weight: 500; }
+      .big { margin: 6px 0 0; font-size: 3.6rem; font-weight: 700; line-height: 1; letter-spacing: -.03em; }
+      .big small { font-size: 1.5rem; font-weight: 600; margin-left: 6px; }
+      .for { margin: 8px 0 0; font-size: .98rem; opacity: .92; }
+      .code-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 20px auto 0; max-width: 340px; padding: 8px 8px 8px 20px; background: var(--cream); color: var(--wine); border-radius: 999px; }
+      .code { font-weight: 700; font-size: 1.45rem; letter-spacing: .12em; }
+      .code-row button { min-height: 46px; padding: 0 20px; border: 0; border-radius: 999px; cursor: pointer; background: var(--cherry); color: #fff; font-family: inherit; font-weight: 600; font-size: .92rem; }
+      .code-row button:active { transform: scale(.97); }
+      .steps { list-style: none; margin: 22px 0 0; padding: 0; text-align: left; display: grid; gap: 12px; }
+      .steps li { display: flex; gap: 12px; align-items: flex-start; font-size: .94rem; line-height: 1.45; }
+      .steps .n { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--rose); color: #fff; display: grid; place-items: center; font-weight: 600; font-size: .82rem; margin-top: 1px; }
+      .steps b { color: #fff; font-weight: 600; }
+      .go-cupom { display: flex; align-items: center; justify-content: center; min-height: 52px; margin-top: 22px; border-radius: 999px; background: var(--rose); color: #fff; text-decoration: none; font-weight: 600; }
+      .fine { margin: 12px 0 0; font-size: .76rem; color: var(--rose-soft); opacity: .9; }
 
-      /* peças postadas, direto na parede verde */
-      .pieces { margin-top: 42px; }
-      .pieces-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; }
-      h2 {
-        margin: 0; font-family: "Fredoka", system-ui, sans-serif; font-weight: 600;
-        font-size: clamp(1.6rem, 6.6vw, 2rem); line-height: 1.15; color: var(--nude);
-      }
-      h2 .star { color: var(--rose-soft); font-size: .7em; vertical-align: .2em; }
-      .pieces-head .note {
-        font-family: "Nanum Pen Script", cursive; font-size: 1.76rem; font-weight: 400;
-        color: var(--rose-soft); transform: rotate(-2deg);
-      }
-      .section-sub { margin: 8px 0 0; font-size: .98rem; line-height: 1.55; color: #dde2cb; max-width: 46ch; }
+      footer { margin-top: 34px; text-align: center; }
+      footer p { margin: 0 auto; max-width: 42ch; font-size: .78rem; line-height: 1.6; color: var(--ink-soft); }
 
-      .search { margin-top: 20px; position: relative; }
-      .search input {
-        width: 100%; min-height: 52px;
-        padding: 12px 18px 12px 47px;
-        border: 1.5px solid rgba(247, 239, 225, .45); border-radius: 999px;
-        background: rgba(247, 239, 225, .1); color: var(--nude);
-        font-family: "Jost", sans-serif; font-size: 1rem; outline: none;
-      }
-      .search input::placeholder { color: #c3cbae; }
-      .search input:focus { border-color: var(--rose-soft); background: rgba(247, 239, 225, .16); }
-      .search svg {
-        position: absolute; left: 18px; top: 50%; transform: translateY(-50%);
-        width: 19px; height: 19px; stroke: #c3cbae; fill: none;
-        stroke-width: 2.2; stroke-linecap: round;
-      }
-      .chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 15px; }
-      .chip {
-        min-height: 42px; padding: 8px 19px;
-        border: 1.5px solid rgba(247, 239, 225, .5); border-radius: 999px;
-        background: transparent; color: var(--nude);
-        font-family: "Jost", sans-serif; font-size: .94rem; font-weight: 500;
-        cursor: pointer;
-      }
-      .chip[aria-pressed="true"] {
-        background: var(--rose); border-color: var(--rose); color: #fffaf0; font-weight: 600;
-      }
-
-      .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 22px; }
-      @media (max-width: 380px) { .grid { grid-template-columns: 1fr; } }
-      .product {
-        background: var(--paper); color: var(--ink);
-        border-radius: 22px; padding-bottom: 4px;
-        box-shadow: 0 14px 28px rgba(24, 30, 16, .30);
-        display: flex; flex-direction: column; overflow: hidden;
-      }
-      /* foto em arco, como uma portinha do atelier */
-      .product .ph {
-        position: relative; margin: 10px 10px 0;
-        aspect-ratio: 4 / 3.6; background: #f0ddd2;
-        border-radius: 130px 130px 14px 14px; overflow: hidden;
-      }
-      .product .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
-      .product .tag {
-        position: absolute; left: 50%; bottom: 10px;
-        transform: translateX(-50%) rotate(-2.5deg);
-        background: #fffdf7; color: var(--ink);
-        font-family: "Nanum Pen Script", cursive; font-size: 1.46rem; font-weight: 400; line-height: 1;
-        padding: 4px 13px 6px; border-radius: 3px; white-space: nowrap;
-        box-shadow: 0 4px 10px rgba(59, 53, 42, .25);
-      }
-      .product .body { padding: 14px 17px 15px; display: flex; flex-direction: column; flex: 1; }
-      .product .pname {
-        margin: 0; font-family: "Fredoka", system-ui, sans-serif; font-weight: 500;
-        font-size: 1.08rem; line-height: 1.32; color: var(--olive-deep);
-      }
-      .product .prices { margin-top: 7px; }
-      .product .old { color: #a79a86; text-decoration: line-through; font-size: .88rem; margin-right: 7px; }
-      .product .price { font-weight: 600; font-size: 1.06rem; color: var(--rose-deep); }
-      .product .buy { margin-top: auto; padding-top: 12px; }
-      .product .buy a {
-        display: inline-flex; align-items: center; gap: 7px; min-height: 44px;
-        color: var(--olive-deep); text-decoration: none; font-weight: 600; font-size: .98rem;
-        border-bottom: 2px solid var(--rose-soft);
-      }
-      .product .buy a:active { color: var(--rose-deep); }
-
-      /* estado vazio em arco */
-      .empty {
-        margin-top: 22px; padding: 46px 30px 32px; text-align: center;
-        border: 1.5px dashed rgba(247, 239, 225, .55);
-        border-radius: 220px 220px 26px 26px;
-        background: rgba(247, 239, 225, .06);
-      }
-      .empty .star-big { font-size: 1.5rem; color: var(--rose-soft); line-height: 1; }
-      .empty h3 {
-        margin: 12px 0 0; font-family: "Fredoka", system-ui, sans-serif; font-weight: 600;
-        font-size: 1.45rem; line-height: 1.25; color: var(--nude);
-      }
-      .empty p { margin: 10px auto 0; max-width: 38ch; font-size: .96rem; line-height: 1.6; color: #dde2cb; }
-      .empty .cta {
-        display: inline-flex; align-items: center; min-height: 48px; margin-top: 19px;
-        padding: 0 27px; border-radius: 999px;
-        background: var(--rose); color: #fffaf0; text-decoration: none; font-weight: 600;
-        box-shadow: 0 10px 20px rgba(24, 30, 16, .3);
-      }
-      .empty .cta:active { transform: scale(.98); }
-
-      footer { margin-top: 42px; text-align: center; }
-      footer .brand {
-        font-family: "Nanum Pen Script", cursive; font-size: 2.09rem; font-weight: 400; color: var(--nude);
-      }
-      footer .brand .star { color: var(--rose-soft); }
-      footer p {
-        margin: 6px auto 0; max-width: 46ch;
-        font-size: .84rem; line-height: 1.6; color: #c3cbae;
-      }
-
-      .toast {
-        position: fixed; left: 50%;
-        bottom: calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
-        transform: translate(-50%, 16px); opacity: 0; pointer-events: none;
-        background: var(--paper); color: var(--ink);
-        font-size: .95rem; font-weight: 500;
-        padding: 13px 22px; border-radius: 999px; max-width: calc(100vw - 32px);
-        text-align: center; transition: opacity .25s ease, transform .25s ease;
-        box-shadow: 0 12px 26px rgba(24, 30, 16, .35);
-        z-index: 10;
-      }
+      .toast { position: fixed; left: 50%; bottom: calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); transform: translate(-50%, 16px); opacity: 0; pointer-events: none; background: var(--wine); color: var(--cream); font-size: .92rem; font-weight: 500; padding: 13px 22px; border-radius: 999px; max-width: calc(100vw - 32px); text-align: center; transition: opacity .25s ease, transform .25s ease; box-shadow: 0 12px 26px rgba(92, 10, 20, .3); z-index: 10; }
       .toast.show { opacity: 1; transform: translate(-50%, 0); }
-      @media (prefers-reduced-motion: reduce) {
-        html { scroll-behavior: auto; }
-        * { transition: none !important; }
-      }
-    
-      /* número da peça e grupos por post */
-      .post-group { margin-top: 30px; }
-      .post-head { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
-      .post-head .pt { font-family:"Nanum Pen Script",cursive; font-size:2rem; font-weight:400; color:var(--rose-soft); }
-      .post-head .pd { font-size:.85rem; color:#c3cbae; }
-      .post-group .grid { margin-top: 12px; }
-      .product .num {
-        position:absolute; left:10px; top:12px;
-        min-width:40px; height:40px; padding:0 8px; border-radius:999px;
-        background:var(--olive); color:var(--nude);
-        display:grid; place-items:center;
-        font-family:"Fredoka",system-ui,sans-serif; font-size:1.05rem;
-        box-shadow:0 4px 10px rgba(24,30,16,.3);
-      }
-      .product .buy { display:flex; flex-direction:column; gap:2px; }
-      .product .buy a { min-height: 40px; }
-      .insta { display:inline-flex; align-items:center; gap:8px; margin-top:14px; color:var(--olive-deep); font-weight:600; text-decoration:none; border-bottom:2px solid var(--rose-soft); min-height:40px; }
+      @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
     </style>
   </head>
   <body>
     <main class="wrap">
 
-      <figure class="hero">
-        <div class="frame">
-          <img src="img/capa.webp" alt="Cantinho do Atelier Criar: poltrona rosa, luminária acesa, vaso com folhagem e gatinho dormindo no tapete, na parede listrada verde-oliva" />
+      <header class="top">
+        <p class="hi">looks · achadinhos · cupom</p>
+        <h1>Livia <span class="sp">✦</span></h1>
+        <p class="sub">Os melhores looks e achadinhos da Shein e da Shopee.</p>
+        <div class="social">
+          <a href="https://instagram.com/closetdalimoon" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.tiktok.com/@closetdalimoon" target="_blank" rel="noopener">TikTok</a>
         </div>
-        <span class="label">com olhar de design <span class="star">★</span></span>
-      </figure>
+      </header>
 
-      <section class="intro">
-        <div class="intro-top">
-          <img class="avatar" src="img/avatar.webp" alt="Ilustração do Atelier Criar" />
-          <div>
-            <p class="hand">entre, fique à vontade</p>
-            <h1>atelier criar <span class="star">★</span></h1>
-          </div>
-        </div>
-        <p class="bio"><strong>Curadoria com olhar de design: casa, moda &amp; beleza.</strong> Peças escolhidas com carinho, bonitas e com preço bom. Todos os links reunidos aqui, num lugar só.</p>
-        <a class="insta" href="https://instagram.com/criar.curadoria" target="_blank" rel="noopener">@criar.curadoria no Instagram →</a>
-
-        <a class="channel" id="channelBtn" href="#" target="_blank" rel="noopener">
-          <span class="wa" aria-hidden="true">
-            <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.030-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.770-1.650-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.89 1.22 3.09.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 21.79h-.01a9.87 9.87 0 0 1-5.030-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 1 1 8.38 4.63m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.890-11.9 0-3.18-1.240-6.160-3.480-8.41"/></svg>
-          </span>
-          <span class="txt">
-            <span class="name">Canal de ofertas no WhatsApp</span>
-            <span class="sub">grátis · as novidades chegam lá primeiro</span>
-          </span>
+      <nav class="links" aria-label="Vitrines">
+        <a class="btn" href="https://onelink.shein.com/65/6cpdwqz9d1xw" target="_blank" rel="noopener sponsored">
+          <span class="t"><b>Looks da Shein</b><span>minha vitrine com todas as peças</span></span>
           <span class="go" aria-hidden="true">→</span>
         </a>
-        <p class="howto">Se a página abrir dentro do Instagram ou do TikTok, toque nos <strong>três pontinhos</strong> no canto da tela e depois em <strong>“abrir no navegador”</strong> para entrar no canal.</p>
-      </section>
+        <a class="btn alt" href="https://collshp.com/vitrinedacaah?view=storefront" target="_blank" rel="noopener sponsored">
+          <span class="t"><b>Achadinhos da Shopee</b><span>minha vitrine com todos os achados</span></span>
+          <span class="go" aria-hidden="true">→</span>
+        </a>
+      </nav>
 
-      <section class="pieces">
-        <div class="pieces-head">
-          <h2>peças que postei <span class="star">★</span></h2>
-          <span class="note">tudo num lugar só</span>
+      <section class="coupon" aria-label="Cupom Shein">
+        <p class="eyebrow">Shein · novos usuários</p>
+        <p class="big">50%<small>OFF</small></p>
+        <p class="for">Cupom de 50% de desconto apenas para novos usuários.</p>
+        <div class="code-row">
+          <span class="code" id="code">3Q5538K</span>
+          <button type="button" id="copy">Copiar código</button>
         </div>
-        <p class="section-sub">Viu uma peça no post? Procure pelo <strong style="color:var(--nude)">número</strong> ou pelo nome. Toque para comprar direto na loja.</p>
-
-        <div class="search">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
-          <input id="search" type="search" inputmode="search" placeholder="Número ou nome da peça…" aria-label="Procurar pelo número ou nome da peça" />
-        </div>
-
-        <div id="lista"></div>
-
-        <div class="empty" id="empty" style="display:none">
-          <div class="star-big" aria-hidden="true">★</div>
-          <h3 id="emptyTitle">não achei essa peça por aqui</h3>
-          <p id="emptyText">Confira o número no post ou tente outra palavra. No canal as novidades chegam primeiro.</p>
-          <a class="cta" href="#" id="emptyCta" target="_blank" rel="noopener">entrar no canal →</a>
-        </div>
+        <ol class="steps">
+          <li><span class="n">1</span><span>Baixe o app da Shein e crie sua conta. A oferta é só para <b>novos usuários</b>.</span></li>
+          <li><span class="n">2</span><span>Na barra de busca, pesquise por <b>3Q5538K</b>.</span></li>
+          <li><span class="n">3</span><span>Siga as instruções do app para liberar o cupom.</span></li>
+        </ol>
+        <a class="go-cupom" href="https://onelink.shein.com/65/6cp4637ils9c" target="_blank" rel="noopener sponsored">Começar pelo meu link →</a>
+        <p class="fine">Condições da Shein. Oferta por tempo limitado.</p>
       </section>
 
       <footer>
-        <div class="brand">atelier criar <span class="star">★</span></div>
-        <p>@criar.curadoria · curadoria com olhar de design<br />
-        Alguns links são de afiliada: você não paga nada a mais e ainda ajuda o Atelier a continuar. Preços e estoque podem mudar na loja.</p>
+        <p>@closetdalimoon · looks e achadinhos<br />
+        Alguns links são de afiliada: você não paga nada a mais e ainda ajuda a manter o perfil. Preços e estoque podem mudar na loja.</p>
       </footer>
 
     </main>
     <div class="toast" id="toast" role="status"></div>
 
     <script>
-      // Os produtos vêm do arquivo produtos.json (o bot do Telegram atualiza sozinho).
-      var DADOS_RESERVA = /*DADOS*/null;
-      var CANAL = "https://whatsapp.com/channel/0029VbE4uUQHLHQWm93zbF3Y";
-      var lista = document.getElementById("lista");
-      var empty = document.getElementById("empty");
-      var searchInput = document.getElementById("search");
-      var PRODUTOS = [];
-
-      function esc(s) {
-        return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
-          return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-        });
+      function aviso(msg) {
+        var t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show");
+        setTimeout(function () { t.classList.remove("show"); }, 2200);
       }
-      function dataBR(d) { var p = String(d || "").split("-"); return p.length === 3 ? p[2] + "/" + p[1] : ""; }
-      function semAcento(s) { return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
-
-      function card(p) {
-        var old = p.precoAntigo ? '<span class="old">' + esc(p.precoAntigo) + "</span>" : "";
-        var links = (p.links || []).filter(function (l) { return l && l.url; }).map(function (l) {
-          var loja = l.loja || "loja";
-          var txt = /mercado/i.test(loja) ? "ver no " + loja : "ver na " + loja;
-          return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener sponsored">' + esc(txt) + " →</a>";
-        }).join("");
-        return '<article class="product" id="peca-' + esc(p.n) + '">' +
-          '<div class="ph"><img src="' + esc(p.foto || "img/avatar.webp") + '" alt="' + esc(p.nome) + '" loading="lazy" />' +
-                    '<span class="tag">nº ' + esc(p.n) + "</span></div>" +
-          '<div class="body"><h3 class="pname">' + esc(p.nome) + "</h3>" +
-          '<div class="prices">' + old + '<span class="price">' + esc(p.preco) + "</span></div>" +
-          '<div class="buy">' + links + "</div></div></article>";
-      }
-
-      function render() {
-        var q = semAcento(searchInput.value.trim());
-        var itens = PRODUTOS.filter(function (p) {
-          if (!q) return true;
-          if (/^\d+$/.test(q)) return String(p.n) === q;
-          return semAcento(p.nome).indexOf(q) !== -1;
-        }).sort(function (a, b) { return b.n - a.n; });
-
-        // agrupa por post, o mais novo primeiro
-        var grupos = [], porChave = {};
-        itens.forEach(function (p) {
-          var k = (p.post || "") + "|" + (p.data || "");
-          if (!porChave[k]) { porChave[k] = { post: p.post, data: p.data, itens: [] }; grupos.push(porChave[k]); }
-          porChave[k].itens.push(p);
-        });
-        lista.innerHTML = grupos.map(function (g) {
-          g.itens.sort(function (a, b) { return a.n - b.n; });
-          var head = g.post ? '<div class="post-head"><span class="pt">' + esc(g.post) + ' ★</span><span class="pd">' + esc(dataBR(g.data)) + "</span></div>" : "";
-          return '<div class="post-group">' + head + '<div class="grid">' + g.itens.map(card).join("") + "</div></div>";
-        }).join("");
-        empty.style.display = itens.length ? "none" : "";
-        if (!PRODUTOS.length) {
-          document.getElementById("emptyTitle").textContent = "as primeiras peças estão a caminho";
-          document.getElementById("emptyText").textContent = "Assim que eu postar, cada peça entra aqui com número, foto e link.";
-        }
-      }
-
-      function iniciar(dados) {
-        if (dados && dados.canal) CANAL = dados.canal;
-        PRODUTOS = (dados && dados.produtos) || [];
-        ["channelBtn", "emptyCta"].forEach(function (id) { document.getElementById(id).href = CANAL; });
-        var m = location.hash.match(/(\d+)/);
-        if (m) searchInput.value = m[1];
-        render();
-      }
-
-      searchInput.addEventListener("input", render);
-      fetch("produtos.json?v=" + Date.now(), { cache: "no-store" })
-        .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-        .then(iniciar)
-        .catch(function () { iniciar(DADOS_RESERVA); });
+      document.getElementById("copy").addEventListener("click", function () {
+        var code = document.getElementById("code").textContent.trim();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(code).then(function () { aviso("Código copiado! Cole na busca da Shein."); }, function () { aviso("Segure o código para copiar."); });
+        } else { aviso("Segure o código para copiar."); }
+      });
     </script>
   </body>
 </html>
